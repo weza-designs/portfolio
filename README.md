@@ -4,6 +4,12 @@
 
 This repository is our public portfolio. Client code stays private, and clients are named only with their permission. Each page explains what we built, how it is built, and how we know it works.
 
+### Quality at a glance
+
+| ~9,500 | 316 | 79% → 92% | 0 |
+|:---:|:---:|:---:|:---:|
+| automated tests across our products | written test cases in Qase for Weza HR | AI assistant pass rate, before and after | permission or prompt-injection failures |
+
 ---
 
 ## Selected work
@@ -11,7 +17,7 @@ This repository is our public portfolio. Client code stays private, and clients 
 | Project | What it is | Status |
 |---|---|---|
 | [Active Circle](projects/wellness-centre-platform.md) | Four apps on one backend for a multi-facility wellness centre: staff system, member app, member website and gym-floor TV. M-Pesa and card payments, QR door access, bookings, loyalty | In build, ahead of plan |
-| [Weza HR](projects/weza-hr.md) | Multi-company HR and operations: clock-in with geofence and QR, shifts, leave, payroll, contracts with e-signing, checklists | In daily use by Second Cup |
+| [Weza HR](projects/weza-hr.md) | Multi-company HR and operations: location-checked clock-in, shifts, leave, payroll, contracts with e-signing, checklists | In daily use by Second Cup |
 | [Weza POS and Invoice](projects/weza-pos.md) | Point of sale, invoicing, inventory, restaurant tools and accounting, with an AI assistant in English, Kiswahili and Sheng | Live with businesses |
 | [Turtle Rewards](projects/turtle-rewards.md) | Loyalty on WhatsApp with no app to download, for shops, malls and brands | Proven with 11 paying businesses, now on version 3 |
 | [Travel4Purpose](projects/travel-trip-hub.md) | A trip app for confirmed travellers plus a back office for staff and partner organisations | Feature-complete |
@@ -35,7 +41,7 @@ Every system is built to be dependable from day one. In short:
 
 - **Each business's data is kept separate**, checked by the application and enforced again by the database itself.
 - **Money is handled to the cent.** Amounts are whole numbers in the smallest unit, the server calculates every total, and payments are only marked paid when the provider confirms them.
-- **Thousands of automated tests** run on every change, including browser tests that click through the real app, and nothing goes live unless they pass.
+- **Thousands of automated tests** run on every change, including browser tests that click through the real app, linked to written test cases in Qase so gaps are visible. Nothing goes live unless they pass.
 - **Written specifications first.** Every screen, rule and error message is written down before it is built, and the build is checked against it.
 
 More detail: [How we build](HOW-WE-BUILD.md).

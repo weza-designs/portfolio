@@ -48,6 +48,8 @@ Across our products that's about 9,500 automated tests, run on every change:
 - **Browser tests** (Playwright) that sign in and click through the real app, plus visual regression tests that catch unintended layout changes.
 - **Mobile tests** for Flutter apps, and **accessibility checks** against WCAG 2.1 AA.
 - **Mutation testing of the safeguards:** we deliberately remove a protection and confirm a test fails. A test that passes either way proves nothing.
+- **Written test cases in Qase,** linked to the automated tests that run them, with manual cases for what automation can't cover yet, so coverage gaps are visible rather than assumed.
+- **We review the tests, not just the code.** A test that can pass without checking anything is a bug, and we look for them.
 - **AI evaluation suites** for AI features, measuring pass rates over repeated runs, because the answers change every time. [See an example](https://github.com/weza-designs/ai-invoice-assistant-evals).
 
 ## 6. Release

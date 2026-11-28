@@ -12,7 +12,7 @@
 
 Each company gets its own web address and its own staff, roles and settings, all on one shared platform.
 
-**For staff:** clock in and out (location-checked, with a QR fallback), see their schedule, request leave, read payslips, sign their contract, and complete shift checklists.
+**For staff:** clock in and out (location-checked), see their schedule, request leave, read payslips, sign their contract, and complete shift checklists.
 
 **For supervisors and managers:** rosters and shifts, approvals, attendance, checklists, and day-to-day team operations.
 
@@ -40,8 +40,15 @@ Each company gets its own web address and its own staff, roles and settings, all
 
 - **About 1,850 API tests and 43 Playwright browser test files**, run before every commit by one script that runs exactly what CI runs.
 - **CI** checks formatting, lint, types, the dependency security audit, that the database schema matches its migrations, the full test suite, and then starts the built app to confirm it actually boots. It also reports the date boundary between company time and server time, a classic source of payroll and attendance bugs.
+- **Test cases in Qase:** 316 written test cases in 15 suites, each with steps, expected results, priority and severity. The 274 automated ones are linked one-to-one to their Playwright tests, and CI reports the 263 cases in the main browser suite to Qase. A pass that only happened on a retry is marked flaky rather than clean, and the build fails if any test has no matching case.
+- **Coverage gaps are written down:** 42 manual cases cover what the browser suite can't, such as clock-in on a real phone inside and outside the geofence, contract PDFs on iPhone Safari, and camera uploads.
+- **Reviewing the tests themselves:** writing the cases meant reading every test against the spec. That found nine tests that could pass without checking anything, two tests that would fail for three hours a day because they compare against UTC instead of Nairobi time, and a QR fallback that staff were told to use but couldn't reach. Each was logged as a bug report with steps, severity and evidence.
 - **Three written audits:** security, code quality and financial integrity, each run cold by a fresh reviewer, with findings tracked to closure.
 - **Mutation-tested features:** new protections are tested by deliberately removing them and confirming a test fails.
+
+![Weza HR test runs in Qase, each reporting 263 automated cases](../assets/qase-weza-hr-test-runs.png)
+
+*Weza HR test runs in Qase. Pushes, pull requests and nightly runs report their results automatically.*
 
 ## First week of real use
 
