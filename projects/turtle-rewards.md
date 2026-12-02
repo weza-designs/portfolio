@@ -1,7 +1,7 @@
 # Turtle Rewards
 
 **Product:** Weza's loyalty platform for Kenya, for independent shops, shopping malls and consumer brands.
-**Traction:** the earlier version signed 11 paying businesses and 4,000+ customers in its first 6 months, with no marketing budget, and was selected for the GITEX Europe Universe pitch final in 2025.
+**Traction:** the earlier version reached 5,000+ customers earning points across partner businesses, with no marketing budget, and was a Top 10 finalist at the GITEX startup competition in Morocco in 2025.
 **Status:** version 3, a ground-up rebuild, is in progress.
 **Role:** founder, product, architecture and build.
 
