@@ -19,7 +19,7 @@ This repository is our public portfolio. Client code stays private, and clients 
 | [Active Circle](projects/wellness-centre-platform.md) | Four apps on one backend for a multi-facility wellness centre: staff system, member app, member website and gym-floor TV. M-Pesa and card payments, QR door access, bookings, loyalty | In build, ahead of plan |
 | [Weza HR](projects/weza-hr.md) | Multi-company HR and operations: location-checked clock-in, shifts, leave, payroll, contracts with e-signing, checklists | In daily use by Second Cup |
 | [Weza POS and Invoice](projects/weza-pos.md) | Point of sale, invoicing, inventory, restaurant tools and accounting, with an AI assistant in English, Kiswahili and Sheng | Live with businesses |
-| [Turtle Rewards](projects/turtle-rewards.md) | Loyalty on WhatsApp with no app to download, for shops, malls and brands | Proven with 11 paying businesses, now on version 3 |
+| [Turtle Rewards](projects/turtle-rewards.md) | Loyalty on WhatsApp with no app to download, for shops, malls and brands | 5,000+ customers on the earlier version, now on version 3 |
 | [Travel4Purpose](projects/travel-trip-hub.md) | A trip app for confirmed travellers plus a back office for staff and partner organisations | Feature-complete |
 | [Testing an AI assistant](https://github.com/weza-designs/ai-invoice-assistant-evals) | How we measure an AI whose answers change every time: 79% to 92% pass rate | Public, with scenarios and results |
 

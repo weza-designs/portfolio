@@ -50,6 +50,7 @@ Behind them: memberships with freezes and installments, family and corporate acc
 - **Every endpoint has a test proving the wrong user is refused**, not just that the right user is let in.
 - **Permissions fail closed:** a route that doesn't declare a permission is refused.
 - **Audit log:** every change records who, what, when, before and after, in the same database transaction, and log entries are hash-chained so tampering can be detected.
+- **Tested on a real low-end phone:** the member app is checked on a low-end Android reference phone before Flutter upgrades. Two sessions found three bugs the automated tests missed (a signature pad that lost strokes while the page scrolled, a phone-number field clipped at large text sizes, and wrong wording about which channel sent the sign-in code). Each fix came with a test that reproduces that phone's screen size.
 
 ## How the work is organised
 
